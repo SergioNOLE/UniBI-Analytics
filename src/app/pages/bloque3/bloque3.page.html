@@ -1,0 +1,83 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tabs/arquitectura" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>
+      <div class="header-title">
+        <span class="header-sub">Bloque 3</span>
+        <span class="header-main">Proceso ETL</span>
+      </div>
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <div class="intro-card green">
+    <ion-icon name="filter-outline"></ion-icon>
+    <div>
+      <h2>Extract · Transform · Load</h2>
+      <p>Pipeline de transformación que convierte datos crudos en información limpia, anonimizada y lista para el Data Warehouse</p>
+    </div>
+  </div>
+
+  <p class="section-label">ETAPAS DEL PROCESO</p>
+
+  <div class="etapa-card">
+    <div class="etapa-header">
+      <div class="etapa-badge blue">E</div>
+      <h3>EXTRACT — Extracción</h3>
+    </div>
+    <p>Conexión a las fuentes: Sistema Académico, LMS Moodle, Bienestar Universitario y APIs externas (INEI, SUNEDU). Se extraen los datos crudos respetando los horarios de menor carga del sistema.</p>
+    <div class="etapa-detalle">
+      <span>Frecuencia: Diaria</span>
+      <span>Formato: JSON / CSV</span>
+    </div>
+  </div>
+
+  <div class="etapa-card">
+    <div class="etapa-header">
+      <div class="etapa-badge green">T</div>
+      <h3>TRANSFORM — Transformación</h3>
+    </div>
+    <p>Limpieza de nulos, estandarización de formatos, deduplicación de registros y enriquecimiento con variables calculadas como el Índice de Riesgo Integral.</p>
+    <div class="subtareas">
+      <div class="subtarea"><ion-icon name="shield-checkmark-outline"></ion-icon><span>Anonimización de datos personales</span></div>
+      <div class="subtarea"><ion-icon name="shield-checkmark-outline"></ion-icon><span>Filtros de sesgo algorítmico</span></div>
+      <div class="subtarea"><ion-icon name="shield-checkmark-outline"></ion-icon><span>Reglas de negocio aplicadas</span></div>
+      <div class="subtarea"><ion-icon name="shield-checkmark-outline"></ion-icon><span>NLP para datos no estructurados</span></div>
+    </div>
+  </div>
+
+  <div class="etapa-card">
+    <div class="etapa-header">
+      <div class="etapa-badge amber">L</div>
+      <h3>LOAD — Carga</h3>
+    </div>
+    <p>Carga incremental al Data Warehouse. Solo se insertan registros nuevos o modificados, optimizando el rendimiento y manteniendo el historial completo del estudiante.</p>
+    <div class="etapa-detalle">
+      <span>Tipo: Incremental</span>
+      <span>Destino: Data Warehouse</span>
+    </div>
+  </div>
+
+  <p class="section-label">EPISODIOS DE CARGA</p>
+
+  <div class="episodio-card">
+    <div class="ep-badge">EP1</div>
+    <div>
+      <h3>Episodio 1 — Primera Carga</h3>
+      <p>500 registros base de estudiantes con datos académicos, asistencia y financieros del semestre 2026-I</p>
+    </div>
+  </div>
+
+  <div class="episodio-card">
+    <div class="ep-badge ep2">EP2</div>
+    <div>
+      <h3>Episodio 2 — Segunda Carga</h3>
+      <p>500 registros adicionales para alcanzar 1,000 registros totales y validar la escalabilidad del pipeline</p>
+    </div>
+  </div>
+
+</ion-content>

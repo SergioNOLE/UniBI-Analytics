@@ -1,0 +1,64 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>
+      <div class="header-title">
+        <span class="header-sub">UniBI Analytics · 2026-I</span>
+        <span class="header-main">Estudiantes</span>
+      </div>
+    </ion-title>
+    <ion-buttons slot="end">
+      <ion-button><ion-icon name="notifications-outline"></ion-icon></ion-button>
+      <ion-button><ion-icon name="ellipsis-vertical-outline"></ion-icon></ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <p class="section-label">GESTIÓN DE ESTUDIANTES</p>
+
+  <div class="search-box">
+    <ion-icon name="search-outline"></ion-icon>
+    <span class="search-placeholder">Buscar estudiante o código...</span>
+  </div>
+
+  <div class="resumen-grid">
+    <div class="resumen-card">
+      <p class="resumen-valor">{{ estudiantes.length }}</p>
+      <p class="resumen-label">Total</p>
+    </div>
+    <div class="resumen-card">
+      <p class="resumen-valor red">{{ totalRiesgo }}</p>
+      <p class="resumen-label">En riesgo</p>
+    </div>
+    <div class="resumen-card">
+      <p class="resumen-valor green">{{ totalAtendidos }}</p>
+      <p class="resumen-label">Atendidos</p>
+    </div>
+  </div>
+
+  <div class="tabla-card">
+    <div class="tabla-header">
+      <span>Estudiante</span>
+      <div class="tabla-cols">
+        <span>Prom.</span>
+        <span>Asist.</span>
+        <span>Score</span>
+      </div>
+    </div>
+
+    <div *ngFor="let est of estudiantes; let i = index"
+         [class]="'tabla-fila' + (i === estudiantes.length - 1 ? ' last' : '')">
+      <div class="est-info">
+        <p class="est-nombre">{{ est.nombre }}</p>
+        <p class="est-codigo">{{ est.codigo }}</p>
+      </div>
+      <div class="tabla-cols">
+        <span class="col-val">{{ est.promedio }}</span>
+        <span class="col-val">{{ est.asistencia }}%</span>
+        <span [class]="'col-score ' + getScoreClass(est.score)">{{ est.score }}%</span>
+      </div>
+    </div>
+
+  </div>
+
+</ion-content>

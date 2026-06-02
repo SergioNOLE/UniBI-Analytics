@@ -1,0 +1,84 @@
+.intro-card {
+  display: flex; align-items: flex-start; gap: 14px;
+  border-radius: 12px; padding: 16px; margin-bottom: 16px;
+  ion-icon { font-size: 28px; flex-shrink: 0; margin-top: 2px; }
+  h2 { font-size: 15px; font-weight: 600; color: #e8eaf0; margin: 0 0 6px; }
+  p  { font-size: 12px; color: #7a8aaa; margin: 0; line-height: 1.5; }
+  &.blue { background: #0d2a4a; border: 1px solid #185FA5; ion-icon { color: #4fc3f7; } }
+}
+
+.fact-card {
+  background: #16213e; border-radius: 10px;
+  border: 2px solid #185FA5; margin-bottom: 14px; overflow: hidden;
+}
+
+.fact-header {
+  display: flex; align-items: center; gap: 8px;
+  background: #0d2a4a; padding: 12px 14px;
+  ion-icon { font-size: 18px; color: #4fc3f7; }
+  h3 { font-size: 14px; font-weight: 600; color: #e8eaf0; margin: 0; flex: 1; }
+}
+
+.badge-fact {
+  font-size: 9px; background: #185FA5; color: white;
+  padding: 2px 8px; border-radius: 4px; font-weight: 700;
+}
+
+.fact-campos { padding: 6px 0; }
+
+.campo {
+  display: flex; align-items: center; gap: 8px;
+  padding: 6px 14px; border-bottom: 1px solid #1e2d4a;
+  &:last-child { border-bottom: none; }
+  span:first-child { flex: 1; font-size: 12px; font-family: monospace; color: #e8eaf0; }
+  ion-icon { font-size: 14px; flex-shrink: 0; }
+  &.pk { ion-icon { color: #EF9F27; } }
+  &.fk span:first-child { color: #4fc3f7; }
+  &.med span:first-child { color: #4caf82; }
+}
+
+.tipo {
+  font-size: 9px; padding: 2px 6px; border-radius: 3px; font-weight: 600;
+  background: #EF9F27; color: #1a1a2e;
+  &.fk-tipo  { background: #0d2a4a; color: #4fc3f7; }
+  &.med-tipo { background: #0a2a1e; color: #4caf82; }
+}
+
+.dim-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 14px;
+}
+
+.dim-card {
+  background: #16213e; border-radius: 10px;
+  border: 1px solid #1e2d4a; padding: 12px;
+  h4 { font-size: 12px; font-weight: 600; color: #4fc3f7; margin: 0 0 8px; border-bottom: 1px solid #1e2d4a; padding-bottom: 6px; }
+  p  { font-size: 10px; color: #7a8aaa; margin: 3px 0; font-family: monospace; }
+}
+
+.kimball-card {
+  background: #16213e; border-radius: 10px;
+  border-left: 4px solid #185FA5; padding: 14px;
+  p { font-size: 12px; color: #7a8aaa; margin: 0; line-height: 1.6; }
+}
+
+.diagrama-container {
+  background: #16213e;
+  border-radius: 12px;
+  border: 1px solid #1e2d4a;
+  padding: 12px;
+  margin-bottom: 14px;
+  overflow: hidden;
+}
+
+.diagrama-hint {
+  font-size: 10px;
+  color: #4a5a7a;
+  text-align: center;
+  margin: 0 0 8px;
+}
+
+.diagrama-img {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+}

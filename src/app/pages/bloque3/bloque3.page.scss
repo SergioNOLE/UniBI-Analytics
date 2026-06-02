@@ -1,0 +1,56 @@
+.intro-card {
+  display: flex; align-items: flex-start; gap: 14px;
+  border-radius: 12px; padding: 16px; margin-bottom: 16px;
+  ion-icon { font-size: 28px; flex-shrink: 0; margin-top: 2px; }
+  h2 { font-size: 15px; font-weight: 600; color: #e8eaf0; margin: 0 0 6px; }
+  p  { font-size: 12px; color: #7a8aaa; margin: 0; line-height: 1.5; }
+  &.green { background: #0a2a1e; border: 1px solid #0F6E56; ion-icon { color: #4caf82; } }
+}
+
+.etapa-card {
+  background: #16213e; border-radius: 10px;
+  border: 1px solid #1e2d4a; padding: 14px; margin-bottom: 10px;
+  p { font-size: 12px; color: #7a8aaa; margin: 8px 0; line-height: 1.5; }
+}
+
+.etapa-header {
+  display: flex; align-items: center; gap: 10px; margin-bottom: 4px;
+  h3 { font-size: 14px; font-weight: 600; color: #e8eaf0; margin: 0; }
+}
+
+.etapa-badge {
+  width: 28px; height: 28px; border-radius: 6px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 700; flex-shrink: 0;
+  &.blue  { background: #0d2a4a; color: #4fc3f7; }
+  &.green { background: #0a2a1e; color: #4caf82; }
+  &.amber { background: #2a1a05; color: #EF9F27; }
+}
+
+.etapa-detalle {
+  display: flex; gap: 10px; margin-top: 8px; flex-wrap: wrap;
+  span { font-size: 10px; background: #0f1b2d; color: #7a8aaa; padding: 3px 10px; border-radius: 4px; }
+}
+
+.subtareas { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+.subtarea {
+  display: flex; align-items: center; gap: 8px;
+  ion-icon { font-size: 16px; color: #4caf82; flex-shrink: 0; }
+  span { font-size: 12px; color: #7a8aaa; }
+}
+
+.episodio-card {
+  display: flex; align-items: flex-start; gap: 12px;
+  background: #16213e; border-radius: 10px;
+  border: 1px solid #1e2d4a; padding: 14px; margin-bottom: 8px;
+  h3 { font-size: 13px; font-weight: 600; color: #e8eaf0; margin: 0 0 4px; }
+  p  { font-size: 11px; color: #7a8aaa; margin: 0; line-height: 1.4; }
+}
+
+.ep-badge {
+  width: 42px; height: 42px; border-radius: 8px; flex-shrink: 0;
+  background: #185FA5; color: white;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px; font-weight: 700;
+  &.ep2 { background: #0F6E56; }
+}

@@ -1,0 +1,71 @@
+.bloque {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--card-border);
+  border-left-width: 4px;
+  background: var(--card-bg);
+  margin-bottom: 4px;
+
+  ion-icon { font-size: 18px; color: #4a5a7a; }
+
+  &-info {
+    flex: 1;
+    h3 { font-size: 14px; font-weight: 600; margin: 0 0 3px; color: #e8eaf0; }
+    p  { font-size: 11px; color: var(--label-color); margin: 0; }
+  }
+
+  &-blue   { border-left-color: #185FA5; }
+  &-gray   { border-left-color: #888780; }
+  &-green  { border-left-color: #0F6E56; }
+  &-amber  { border-left-color: #BA7517; }
+  &-purple { border-left-color: #534AB7; }
+  &-solid-blue { background: #185FA5; border: none; }
+}
+
+.bloque-numero {
+  width: 28px; height: 28px; border-radius: 6px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px; font-weight: 600; flex-shrink: 0;
+  &.blue   { background: #0d2a4a; color: #4fc3f7; }
+  &.gray   { background: #2a2a3a; color: #aaa; }
+  &.green  { background: #0a2a1e; color: #4caf82; }
+  &.amber  { background: #2a1a05; color: #EF9F27; }
+  &.purple { background: #1a1535; color: #9c8fef; }
+  &.white  { background: rgba(255,255,255,0.2); color: #E6F1FB; }
+}
+
+.flecha { text-align: center; color: #2a3a5a; font-size: 12px; margin: 2px 0; }
+
+.chips-row { display: flex; flex-wrap: wrap; gap: 4px; margin: 4px 0 4px 6px; }
+
+.chip {
+  font-size: 10px; padding: 3px 10px; border-radius: 4px; font-weight: 500;
+  &.blue   { background: #0d2a4a; color: #4fc3f7; }
+  &.gray   { background: #2a2a3a; color: #aaaaaa; }
+  &.amber  { background: #2a1a05; color: #EF9F27; }
+  &.purple { background: #1a1535; color: #9c8fef; }
+}
+
+.white-text { color: #E6F1FB !important; }
+.light-text { color: #85B7EB !important; }
+
+/* Iconos con color según bloque */
+.bloque-blue   ion-icon { color: #4fc3f7; }
+.bloque-gray   ion-icon { color: #aaaaaa; }
+.bloque-green  ion-icon { color: #4caf82; }
+.bloque-amber  ion-icon { color: #EF9F27; }
+.bloque-purple ion-icon { color: #9c8fef; }
+
+.chevron {
+  font-size: 16px;
+  color: #4a5a7a;
+  flex-shrink: 0;
+}
+
+.bloque {
+  cursor: pointer;
+  &:active { opacity: 0.8; }
+}

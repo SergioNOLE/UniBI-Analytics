@@ -1,0 +1,68 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tabs/arquitectura" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>
+      <div class="header-title">
+        <span class="header-sub">Bloque 6</span>
+        <span class="header-main">Capa Semántica — KPIs</span>
+      </div>
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <div class="intro-card purple">
+    <ion-icon name="analytics-outline"></ion-icon>
+    <div>
+      <h2>Modelo Semántico y KPIs Estratégicos</h2>
+      <p>Capa de negocio que traduce los datos del Data Warehouse en métricas clave para la toma de decisiones institucionales</p>
+    </div>
+  </div>
+
+  <p class="section-label">INDICADORES CLAVE DE DESEMPEÑO</p>
+
+  <div *ngFor="let kpi of kpis" class="kpi-card">
+    <div class="kpi-header">
+      <span [class]="'kpi-num ' + kpi.color">{{ kpi.num }}</span>
+      <div class="kpi-badges">
+        <span class="badge-meta">Meta: {{ kpi.meta }}</span>
+        <span class="badge-freq">{{ kpi.frecuencia }}</span>
+      </div>
+    </div>
+    <h3>{{ kpi.nombre }}</h3>
+    <div class="kpi-formula">
+      <span class="formula-label">Fórmula:</span>
+      <span class="formula-text">{{ kpi.formula }}</span>
+    </div>
+  </div>
+
+  <p class="section-label">REGLAS DE NEGOCIO</p>
+
+  <div class="regla-card">
+    <span class="regla-trigger red">ALERTA CRÍTICA</span>
+    <p>Si Promedio &lt; 12 <strong>Y</strong> Asistencia &lt; 70% → Score Riesgo Alto (≥ 70)</p>
+  </div>
+
+  <div class="regla-card">
+    <span class="regla-trigger amber">ALERTA MEDIA</span>
+    <p>Si Promedio &lt; 14 <strong>O</strong> Mora Financiera activa → Score Riesgo Medio (50-69)</p>
+  </div>
+
+  <div class="regla-card">
+    <span class="regla-trigger green">ESTABLE</span>
+    <p>Si Promedio ≥ 14 <strong>Y</strong> Asistencia ≥ 85% <strong>Y</strong> Sin mora → Score Bajo (&lt; 50)</p>
+  </div>
+
+  <p class="section-label">CATÁLOGO SEMÁNTICO</p>
+
+  <div class="catalogo-card">
+    <div class="catalogo-item"><span class="cat-term">nivel_riesgo</span><span class="cat-def">Clasificación binaria: 1=En riesgo, 0=Estable</span></div>
+    <div class="catalogo-item"><span class="cat-term">score_ia</span><span class="cat-def">Probabilidad de deserción del 0% al 100%</span></div>
+    <div class="catalogo-item"><span class="cat-term">indice_permanencia</span><span class="cat-def">Métrica compuesta de retención estudiantil</span></div>
+    <div class="catalogo-item"><span class="cat-term">alerta_temprana</span><span class="cat-def">Flag activado cuando 2+ KPIs superan umbral</span></div>
+  </div>
+
+</ion-content>

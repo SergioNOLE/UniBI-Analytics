@@ -1,0 +1,47 @@
+.filtros-row { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; }
+
+.filtro-chip {
+  font-size: 11px; padding: 5px 14px; border-radius: 20px;
+  border: 1px solid var(--card-border); color: var(--label-color);
+  background: var(--card-bg);
+  &.active { background: #E24B4A; color: white; border-color: #E24B4A; font-weight: 600; }
+}
+
+.alerta-card {
+  background: var(--card-bg); border-radius: 10px;
+  border: 1px solid var(--card-border); border-left-width: 4px;
+  padding: 12px 14px; margin-bottom: 10px;
+  &.red-border   { border-left-color: #E24B4A; }
+  &.amber-border { border-left-color: #EF9F27; }
+}
+
+.alerta-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px; }
+.alerta-nombre { font-size: 15px; font-weight: 600; color: #e8eaf0; margin: 0 0 4px; }
+.alerta-sub    { font-size: 11px; color: var(--label-color); margin: 0; }
+
+.score-box { text-align: right; p { margin: 0; } }
+.score-valor { font-size: 26px; font-weight: 600; line-height: 1;
+  &.red   { color: #E24B4A; }
+  &.amber { color: #EF9F27; }
+}
+.score-label { font-size: 10px; color: var(--label-color); }
+
+.alerta-footer { display: flex; justify-content: space-between; align-items: center; }
+
+.chip { font-size: 11px; padding: 3px 10px; border-radius: 4px; font-weight: 600;
+  &.red   { background: #2a0a0a; color: #E24B4A; }
+  &.amber { background: #2a1a05; color: #EF9F27; }
+}
+
+.accion-btn {
+  font-size: 12px; padding: 5px 14px; border-radius: 6px;
+  border: 1px solid var(--card-border); background: transparent;
+  color: var(--label-color); cursor: pointer;
+}
+
+/* Fondo sutil en score alto */
+.score-box {
+  background: #1e2d4a;
+  border-radius: 8px;
+  padding: 6px 10px;
+}

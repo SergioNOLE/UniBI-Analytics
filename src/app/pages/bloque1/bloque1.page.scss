@@ -1,0 +1,31 @@
+.intro-card {
+  display: flex; align-items: flex-start; gap: 14px;
+  border-radius: 12px; padding: 16px; margin-bottom: 16px;
+  ion-icon { font-size: 28px; flex-shrink: 0; margin-top: 2px; }
+  h2 { font-size: 15px; font-weight: 600; color: #e8eaf0; margin: 0 0 6px; }
+  p  { font-size: 12px; color: #7a8aaa; margin: 0; line-height: 1.5; }
+  &.blue { background: #0d2a4a; border: 1px solid #185FA5; ion-icon { color: #4fc3f7; } }
+}
+
+.fuente-card {
+  display: flex; align-items: flex-start; gap: 12px;
+  background: #16213e; border-radius: 10px;
+  border: 1px solid #1e2d4a; padding: 14px; margin-bottom: 8px;
+  ion-icon { font-size: 22px; flex-shrink: 0; margin-top: 2px; }
+  h3 { font-size: 13px; font-weight: 600; color: #e8eaf0; margin: 0 0 4px; }
+  p  { font-size: 11px; color: #7a8aaa; margin: 0; line-height: 1.5; }
+}
+
+.icon-blue  { color: #4fc3f7; }
+.icon-green { color: #4caf82; }
+
+.dato-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px;
+}
+
+.dato-item {
+  background: #16213e; border-radius: 10px;
+  border: 1px solid #1e2d4a; padding: 12px;
+  .dato-num { font-size: 20px; font-weight: 600; color: #185FA5; display: block; margin-bottom: 4px; }
+  p { font-size: 11px; color: #7a8aaa; margin: 0; line-height: 1.4; }
+}

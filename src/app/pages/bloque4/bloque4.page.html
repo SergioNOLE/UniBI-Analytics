@@ -1,0 +1,114 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tabs/arquitectura" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>
+      <div class="header-title">
+        <span class="header-sub">Bloque 4</span>
+        <span class="header-main">Data Warehouse</span>
+      </div>
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <div class="intro-card blue">
+    <ion-icon name="cube-outline"></ion-icon>
+    <div>
+      <h2>Modelo Dimensional — Kimball</h2>
+      <p>Esquema copo de nieve que estructura los datos en hechos y dimensiones para optimizar consultas analíticas de BI</p>
+    </div>
+  </div>
+
+  <p class="section-label">DIAGRAMA COPO DE NIEVE</p>
+
+<div class="diagrama-container">
+  <p class="diagrama-hint">Pellizca para hacer zoom</p>
+  <img src="assets/copo-nieve.png" alt="Diagrama copo de nieve — Modelo dimensional deserción estudiantil" class="diagrama-img"/>
+</div>
+
+  <p class="section-label">TABLA DE HECHOS CENTRAL</p>
+
+  <div class="fact-card">
+    <div class="fact-header">
+      <ion-icon name="cube-outline"></ion-icon>
+      <h3>Fact_Desercion</h3>
+      <span class="badge-fact">FACT</span>
+    </div>
+    <div class="fact-campos">
+      <div class="campo pk"><ion-icon name="key-outline"></ion-icon><span>id_hecho</span><span class="tipo">PK</span></div>
+      <div class="campo fk"><span>fk_estudiante</span><span class="tipo fk-tipo">FK</span></div>
+      <div class="campo fk"><span>fk_carrera</span><span class="tipo fk-tipo">FK</span></div>
+      <div class="campo fk"><span>fk_tiempo</span><span class="tipo fk-tipo">FK</span></div>
+      <div class="campo fk"><span>fk_modalidad</span><span class="tipo fk-tipo">FK</span></div>
+      <div class="campo fk"><span>fk_financiamiento</span><span class="tipo fk-tipo">FK</span></div>
+      <div class="campo med"><span>promedio_academico</span><span class="tipo med-tipo">DECIMAL</span></div>
+      <div class="campo med"><span>porcentaje_asistencia</span><span class="tipo med-tipo">DECIMAL</span></div>
+      <div class="campo med"><span>evals_desaprobadas</span><span class="tipo med-tipo">INT</span></div>
+      <div class="campo med"><span>horas_lms</span><span class="tipo med-tipo">DECIMAL</span></div>
+      <div class="campo med"><span>nivel_riesgo</span><span class="tipo med-tipo">INT</span></div>
+    </div>
+  </div>
+
+  <p class="section-label">DIMENSIONES</p>
+
+  <div class="dim-grid">
+    <div class="dim-card">
+      <h4>Dim_Estudiante</h4>
+      <p>id_estudiante</p>
+      <p>nombre</p>
+      <p>edad</p>
+      <p>género</p>
+      <p>nivel_socioeconómico</p>
+    </div>
+    <div class="dim-card">
+      <h4>Dim_Carrera</h4>
+      <p>id_carrera</p>
+      <p>carrera</p>
+      <p>facultad</p>
+      <p>especialidad</p>
+      <p>ciclo</p>
+    </div>
+    <div class="dim-card">
+      <h4>Dim_Tiempo</h4>
+      <p>id_tiempo</p>
+      <p>fecha</p>
+      <p>ciclo_académico</p>
+      <p>mes</p>
+      <p>año</p>
+    </div>
+    <div class="dim-card">
+      <h4>Dim_Modalidad</h4>
+      <p>id_modalidad</p>
+      <p>modalidad</p>
+      <p>presencial</p>
+      <p>virtual</p>
+      <p>híbrido</p>
+    </div>
+    <div class="dim-card">
+      <h4>Dim_Financiamiento</h4>
+      <p>id_financiamiento</p>
+      <p>tipo</p>
+      <p>beca</p>
+      <p>crédito</p>
+      <p>autofinanciado</p>
+    </div>
+    <div class="dim-card">
+      <h4>Dim_Curso</h4>
+      <p>id_curso</p>
+      <p>nombre</p>
+      <p>tipo</p>
+      <p>dificultad</p>
+      <p>créditos</p>
+    </div>
+  </div>
+
+  <p class="section-label">¿POR QUÉ KIMBALL?</p>
+
+  <div class="kimball-card">
+    <p>El modelo de Ralph Kimball permite organizar los datos fragmentados de la universidad (notas, asistencia, pagos) en un esquema estrella fácil de entender. Al estructurar la información en dimensiones y hechos, las autoridades pueden cruzar variables rápidamente para identificar qué alumnos están en riesgo y actuar a tiempo. Además, al ser incremental, permite añadir nuevos módulos sin alterar lo ya programado.</p>
+  </div>
+
+</ion-content>

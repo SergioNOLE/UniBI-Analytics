@@ -1,0 +1,43 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>
+      <div class="header-title">
+        <span class="header-sub">UniBI Analytics · 2026-I</span>
+        <span class="header-main">Alertas Tempranas</span>
+      </div>
+    </ion-title>
+    <ion-buttons slot="end">
+      <ion-button><ion-icon name="notifications-outline"></ion-icon></ion-button>
+      <ion-button><ion-icon name="ellipsis-vertical-outline"></ion-icon></ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <p class="section-label">ALERTAS ACTIVAS HOY · {{ alertas.length }} estudiantes</p>
+
+  <div class="filtros-row">
+    <span class="filtro-chip active">Alto riesgo ({{ alertas | json | slice:0:0 }}{{ (alertas | slice:0:alertas.length) | json | slice:0:0 }}{{ alertas.length }})</span>
+    <span class="filtro-chip">Medio</span>
+    <span class="filtro-chip">Bajo</span>
+  </div>
+
+  <div *ngFor="let alerta of alertas"
+       [class]="'alerta-card ' + getBorderClass(alerta.nivel)">
+    <div class="alerta-header">
+      <div>
+        <p class="alerta-nombre">{{ alerta.nombre }}</p>
+        <p class="alerta-sub">{{ alerta.codigo }} · {{ alerta.carrera }} · Ciclo {{ alerta.ciclo }}</p>
+      </div>
+      <div class="score-box">
+        <p [class]="'score-valor ' + getScoreClass(alerta.nivel)">{{ alerta.score }}%</p>
+        <p class="score-label">Score IA</p>
+      </div>
+    </div>
+    <div class="alerta-footer">
+      <span [class]="'chip ' + getChipClass(alerta.nivel)">{{ alerta.factor }}</span>
+      <button class="accion-btn" (click)="verDetalle(alerta.id)">Ver acción →</button>
+    </div>
+  </div>
+
+</ion-content>

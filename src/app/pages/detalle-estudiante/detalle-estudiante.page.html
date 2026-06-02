@@ -1,0 +1,58 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tabs/alertas" text="Alertas"></ion-back-button>
+    </ion-buttons>
+    <ion-title>
+      <div class="header-title">
+        <span class="header-sub">UniBI Analytics · 2026-I</span>
+        <span class="header-main">Detalle Estudiante</span>
+      </div>
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding" *ngIf="estudiante">
+
+  <!-- Perfil -->
+  <div class="perfil-card">
+    <div class="avatar">{{ estudiante.nombre.charAt(0) }}</div>
+    <div class="perfil-info">
+      <h2>{{ estudiante.nombre }}</h2>
+      <p>{{ estudiante.codigo }} · {{ estudiante.carrera }}</p>
+      <p>Ciclo {{ estudiante.ciclo }}</p>
+    </div>
+  </div>
+
+  <!-- Score de riesgo -->
+  <div class="score-card">
+    <p class="score-titulo">Score de Riesgo IA</p>
+    <div class="score-circle" [style.border-color]="getScoreColor()">
+      <span class="score-numero" [style.color]="getScoreColor()">{{ estudiante.score }}%</span>
+      <span class="score-label-text" [style.color]="getScoreColor()">{{ getScoreLabel() }}</span>
+    </div>
+    <div class="score-detalle">
+      <div class="detalle-item">
+        <span class="detalle-label">Factor principal</span>
+        <span class="detalle-valor">{{ estudiante.factor }}</span>
+      </div>
+      <div class="detalle-item">
+        <span class="detalle-label">Nivel de alerta</span>
+        <span class="detalle-valor" [style.color]="getScoreColor()">{{ estudiante.nivel | titlecase }}</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Intervenciones recomendadas -->
+  <p class="section-label">INTERVENCIONES RECOMENDADAS</p>
+
+  <div *ngFor="let item of intervenciones" [class]="'intervencion-card ' + item.color">
+    <ion-icon [name]="item.icono"></ion-icon>
+    <div class="intervencion-info">
+      <p class="intervencion-titulo">{{ item.titulo }}</p>
+      <p class="intervencion-desc">{{ item.descripcion }}</p>
+    </div>
+    <ion-icon name="checkmark-circle-outline" class="check-icon"></ion-icon>
+  </div>
+
+</ion-content>

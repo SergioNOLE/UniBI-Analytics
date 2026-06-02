@@ -1,0 +1,87 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tabs/arquitectura" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>
+      <div class="header-title">
+        <span class="header-sub">Bloque 5</span>
+        <span class="header-main">Capa de IA</span>
+      </div>
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <div class="intro-card amber">
+    <ion-icon name="hardware-chip-outline"></ion-icon>
+    <div>
+      <h2>Python ML Engine — IA Ética</h2>
+      <p>Motor de Machine Learning con principios de IA Explicable (XAI) y filtros éticos para predicción justa y transparente</p>
+    </div>
+  </div>
+
+  <p class="section-label">VARIABLE OBJETIVO</p>
+
+  <div class="target-card">
+    <div class="target-row">
+      <div class="target-item riesgo">
+        <span class="target-val">1</span>
+        <span class="target-label">En Riesgo</span>
+      </div>
+      <div class="target-divider">nivel_riesgo</div>
+      <div class="target-item estable">
+        <span class="target-val">0</span>
+        <span class="target-label">Estable</span>
+      </div>
+    </div>
+    <p>Variables de entrada: promedio académico, asistencia, cuotas morosas, créditos matriculados, horas LMS</p>
+  </div>
+
+  <p class="section-label">MODELOS IMPLEMENTADOS</p>
+
+  <div *ngFor="let modelo of modelos" class="modelo-card">
+    <div class="modelo-header">
+      <div>
+        <h3>{{ modelo.nombre }}</h3>
+        <span [class]="'tipo-badge ' + modelo.color">{{ modelo.tipo }}</span>
+      </div>
+      <div class="exactitud-circle" [class]="modelo.color">
+        <span>{{ modelo.exactitud }}%</span>
+        <small>exactitud</small>
+      </div>
+    </div>
+    <div class="barra-track">
+      <div class="barra-fill" [class]="modelo.color" [style.width]="getBarWidth(modelo.exactitud)"></div>
+    </div>
+    <p class="modelo-desc">{{ modelo.desc }}</p>
+  </div>
+
+  <p class="section-label">PRINCIPIOS DE IA ÉTICA</p>
+
+  <div class="etica-card">
+    <ion-icon name="checkmark-circle-outline"></ion-icon>
+    <div>
+      <h3>Transparencia (XAI)</h3>
+      <p>Cada predicción incluye las variables que justifican el score de riesgo del estudiante</p>
+    </div>
+  </div>
+
+  <div class="etica-card">
+    <ion-icon name="checkmark-circle-outline"></ion-icon>
+    <div>
+      <h3>Sin sesgos discriminatorios</h3>
+      <p>Filtros éticos eliminan variables como género, etnia o distrito que puedan generar discriminación</p>
+    </div>
+  </div>
+
+  <div class="etica-card">
+    <ion-icon name="checkmark-circle-outline"></ion-icon>
+    <div>
+      <h3>Anonimización de datos</h3>
+      <p>Los datos personales son anonimizados antes del entrenamiento del modelo</p>
+    </div>
+  </div>
+
+</ion-content>

@@ -1,0 +1,7 @@
+{
+  "name": "UniBI-Analytics2",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

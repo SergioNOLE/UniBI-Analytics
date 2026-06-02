@@ -1,0 +1,104 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>
+      <div class="header-title">
+        <span class="header-sub">UniBI Analytics · 2026-I</span>
+        <span class="header-main">Arquitectura del Sistema</span>
+      </div>
+    </ion-title>
+    <ion-buttons slot="end">
+      <ion-button><ion-icon name="notifications-outline"></ion-icon></ion-button>
+      <ion-button><ion-icon name="ellipsis-vertical-outline"></ion-icon></ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <p class="section-label">ARQUITECTURA END-TO-END · 7 BLOQUES · Toca para ver detalle</p>
+
+  <div class="bloque bloque-blue" (click)="irABloque(1)">
+    <div class="bloque-numero blue">1</div>
+    <div class="bloque-info">
+      <h3>Fuentes de Datos</h3>
+      <p>LMS Moodle · Notas · Asistencia · APIs</p>
+    </div>
+    <ion-icon name="chevron-forward-outline" class="chevron"></ion-icon>
+  </div>
+  <div class="flecha">↓</div>
+
+  <div class="bloque bloque-gray" (click)="irABloque(2)">
+    <div class="bloque-numero gray">2</div>
+    <div class="bloque-info">
+      <h3>Staging Area</h3>
+      <p>Landing Zone — Raw Data estudiantil</p>
+    </div>
+    <ion-icon name="chevron-forward-outline" class="chevron"></ion-icon>
+  </div>
+  <div class="flecha">↓</div>
+
+  <div class="bloque bloque-green" (click)="irABloque(3)">
+    <div class="bloque-numero green">3</div>
+    <div class="bloque-info">
+      <h3>Proceso ETL</h3>
+      <p>Limpieza · Filtro ético · Anonimización</p>
+    </div>
+    <ion-icon name="chevron-forward-outline" class="chevron"></ion-icon>
+  </div>
+  <div class="flecha">↓</div>
+
+  <div class="bloque bloque-blue" (click)="irABloque(4)">
+    <div class="bloque-numero blue">4</div>
+    <div class="bloque-info">
+      <h3>Data Warehouse — Modelo Dimensional</h3>
+      <p>Fact_Desercion · Dims: Estudiante, Carrera, Tiempo</p>
+    </div>
+    <ion-icon name="chevron-forward-outline" class="chevron"></ion-icon>
+  </div>
+  <div class="chips-row">
+    <span class="chip blue">Fact_Desercion</span>
+    <span class="chip gray">Dim_Estudiante</span>
+    <span class="chip gray">Dim_Carrera</span>
+    <span class="chip gray">Dim_Modalidad</span>
+  </div>
+  <div class="flecha">↓</div>
+
+  <div class="bloque bloque-amber" (click)="irABloque(5)">
+    <div class="bloque-numero amber">5</div>
+    <div class="bloque-info">
+      <h3>Capa de IA (Predicciones)</h3>
+      <p>Python ML Engine — IA Ética</p>
+    </div>
+    <ion-icon name="chevron-forward-outline" class="chevron"></ion-icon>
+  </div>
+  <div class="chips-row">
+    <span class="chip amber">Árbol de Decisión</span>
+    <span class="chip amber">Random Forest</span>
+    <span class="chip amber">Reg. Logística</span>
+  </div>
+  <div class="flecha">↓</div>
+
+  <div class="bloque bloque-purple" (click)="irABloque(6)">
+    <div class="bloque-numero purple">6</div>
+    <div class="bloque-info">
+      <h3>Capa Semántica (KPIs)</h3>
+      <p>Modelo semántico · Reglas de negocio</p>
+    </div>
+    <ion-icon name="chevron-forward-outline" class="chevron"></ion-icon>
+  </div>
+  <div class="chips-row">
+    <span class="chip purple">Score Riesgo</span>
+    <span class="chip purple">Tasa Retención</span>
+    <span class="chip purple">Efectividad</span>
+  </div>
+  <div class="flecha">↓</div>
+
+  <div class="bloque bloque-solid-blue" (click)="irABloque(7)">
+    <div class="bloque-numero white">7</div>
+    <div class="bloque-info">
+      <h3 class="white-text">Visualización BI — Power BI</h3>
+      <p class="light-text">Dashboard ejecutivo · Descarga el reporte</p>
+    </div>
+    <ion-icon name="chevron-forward-outline" style="color:#B5D4F4"></ion-icon>
+  </div>
+
+</ion-content>

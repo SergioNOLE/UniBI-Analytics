@@ -1,0 +1,66 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tabs/arquitectura" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>
+      <div class="header-title">
+        <span class="header-sub">Bloque 7</span>
+        <span class="header-main">Visualización BI</span>
+      </div>
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <div class="intro-card blue">
+    <ion-icon name="bar-chart-outline"></ion-icon>
+    <div>
+      <h2>Dashboard Ejecutivo — Power BI</h2>
+      <p>Reporte interactivo con KPIs, predicciones y análisis drill-down de la deserción estudiantil universitaria</p>
+    </div>
+  </div>
+
+  <p class="section-label">CONTENIDO DEL REPORTE</p>
+
+  <div class="contenido-card">
+    <div class="contenido-item"><span class="ci-num">01</span><p>KPIs principales: Tasa ausentismo, mora financiera, retención y efectividad de tutorías</p></div>
+    <div class="contenido-item"><span class="ci-num">02</span><p>Gráfico de barras: Riesgo de deserción por facultad y carrera</p></div>
+    <div class="contenido-item"><span class="ci-num">03</span><p>Gráfico circular: Distribución por factor de riesgo (Académico, Económico, Emocional)</p></div>
+    <div class="contenido-item"><span class="ci-num">04</span><p>Línea de tiempo: Evolución de la tasa de deserción por ciclo académico</p></div>
+    <div class="contenido-item"><span class="ci-num">05</span><p>Tabla ranking: Top estudiantes en riesgo con score IA y factor principal</p></div>
+    <div class="contenido-item"><span class="ci-num">06</span><p>Predicciones: Episodio 1 (500 datos) y Episodio 2 (1,000 datos)</p></div>
+    <div class="contenido-item"><span class="ci-num">07</span><p>Filtros: Facultad, Carrera, Ciclo, Factor de riesgo, Modalidad</p></div>
+  </div>
+
+  <p class="section-label">DESCARGAR REPORTE</p>
+
+  <div class="descarga-card">
+    <ion-icon name="desktop-outline"></ion-icon>
+    <div class="descarga-info">
+      <h3>UniBI_Analytics_2026.pbix</h3>
+      <p>Archivo Power BI Desktop · Requiere Power BI Desktop instalado</p>
+    </div>
+    <button class="descarga-btn" (click)="descargarPowerBI()">
+      <ion-icon name="download-outline"></ion-icon>
+    </button>
+  </div>
+
+  <div class="info-card">
+    <ion-icon name="information-circle-outline"></ion-icon>
+    <p>Para abrir el reporte necesitas tener <strong>Power BI Desktop</strong> instalado en tu PC. Es gratuito y puedes descargarlo desde microsoft.com/power-bi</p>
+  </div>
+
+  <p class="section-label">INFRAESTRUCTURA TECNOLÓGICA</p>
+
+  <div class="infra-grid">
+    <div class="infra-item"><span class="infra-icon">🗄️</span><p>Firebase Firestore</p><small>Base de datos</small></div>
+    <div class="infra-item"><span class="infra-icon">☁️</span><p>Firebase Hosting</p><small>Despliegue web</small></div>
+    <div class="infra-item"><span class="infra-icon">🐍</span><p>Python / ML</p><small>Motor IA</small></div>
+    <div class="infra-item"><span class="infra-icon">📊</span><p>Power BI</p><small>Visualización</small></div>
+    <div class="infra-item"><span class="infra-icon">🔷</span><p>Ionic Angular</p><small>App móvil</small></div>
+    <div class="infra-item"><span class="infra-icon">🔐</span><p>Firebase Auth</p><small>Seguridad</small></div>
+  </div>
+
+</ion-content>

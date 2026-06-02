@@ -1,0 +1,64 @@
+.intro-card {
+  display: flex; align-items: flex-start; gap: 14px;
+  border-radius: 12px; padding: 16px; margin-bottom: 16px;
+  ion-icon { font-size: 28px; flex-shrink: 0; margin-top: 2px; }
+  h2 { font-size: 15px; font-weight: 600; color: #e8eaf0; margin: 0 0 6px; }
+  p  { font-size: 12px; color: #7a8aaa; margin: 0; line-height: 1.5; }
+  &.purple { background: #1a1535; border: 1px solid #534AB7; ion-icon { color: #9c8fef; } }
+}
+
+.kpi-card {
+  background: #16213e; border-radius: 10px;
+  border: 1px solid #1e2d4a; padding: 14px; margin-bottom: 8px;
+  h3 { font-size: 13px; font-weight: 600; color: #e8eaf0; margin: 6px 0 8px; }
+}
+
+.kpi-header {
+  display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;
+}
+
+.kpi-num {
+  font-size: 11px; font-weight: 700; padding: 2px 10px; border-radius: 4px;
+  &.red    { background: #2a0a0a; color: #E24B4A; }
+  &.amber  { background: #2a1a05; color: #EF9F27; }
+  &.blue   { background: #0d2a4a; color: #4fc3f7; }
+  &.green  { background: #0a2a1e; color: #4caf82; }
+  &.purple { background: #1a1535; color: #9c8fef; }
+}
+
+.kpi-badges { display: flex; gap: 6px; }
+.badge-meta { font-size: 10px; background: #0f1b2d; color: #7a8aaa; padding: 2px 8px; border-radius: 4px; }
+.badge-freq { font-size: 10px; background: #0f1b2d; color: #4a5a7a; padding: 2px 8px; border-radius: 4px; }
+
+.kpi-formula {
+  display: flex; gap: 6px; flex-wrap: wrap; align-items: center;
+}
+.formula-label { font-size: 10px; color: #4a5a7a; }
+.formula-text  { font-size: 10px; color: #7a8aaa; font-family: monospace; }
+
+.regla-card {
+  background: #16213e; border-radius: 10px;
+  border: 1px solid #1e2d4a; padding: 12px 14px; margin-bottom: 8px;
+  p { font-size: 12px; color: #7a8aaa; margin: 6px 0 0; line-height: 1.5; }
+  strong { color: #e8eaf0; }
+}
+
+.regla-trigger {
+  font-size: 10px; font-weight: 700; padding: 2px 10px; border-radius: 4px;
+  &.red   { background: #2a0a0a; color: #E24B4A; }
+  &.amber { background: #2a1a05; color: #EF9F27; }
+  &.green { background: #0a2a1e; color: #4caf82; }
+}
+
+.catalogo-card {
+  background: #16213e; border-radius: 10px;
+  border: 1px solid #1e2d4a; overflow: hidden;
+}
+
+.catalogo-item {
+  display: flex; gap: 10px; padding: 10px 14px;
+  border-bottom: 1px solid #1e2d4a; flex-wrap: wrap;
+  &:last-child { border-bottom: none; }
+}
+.cat-term { font-size: 11px; font-family: monospace; color: #9c8fef; min-width: 140px; flex-shrink: 0; }
+.cat-def  { font-size: 11px; color: #7a8aaa; }

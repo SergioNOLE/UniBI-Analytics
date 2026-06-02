@@ -1,0 +1,72 @@
+<ion-content>
+  <div class="login-container">
+
+    <div class="logo-area">
+      <div class="logo-circle">
+        <ion-icon name="lock-closed-outline"></ion-icon>
+      </div>
+      <h1>UniBI Analytics</h1>
+      <p>Plataforma Integral de Analítica Universitaria</p>
+    </div>
+
+    <div class="form-card">
+
+      <div class="input-group">
+        <label>Correo electrónico</label>
+        <div class="input-wrapper">
+          <ion-icon name="mail-outline"></ion-icon>
+          <input
+            type="email"
+            [(ngModel)]="email"
+            placeholder="correo@universidad.edu.pe"
+            (keyup.enter)="login()"
+          />
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label>Contraseña</label>
+        <div class="input-wrapper">
+          <ion-icon name="lock-closed-outline"></ion-icon>
+          <input
+            [type]="showPassword ? 'text' : 'password'"
+            [(ngModel)]="password"
+            placeholder="••••••••"
+            (keyup.enter)="login()"
+          />
+          <ion-icon
+            [name]="showPassword ? 'eye-off-outline' : 'eye-outline'"
+            class="eye-icon"
+            (click)="togglePassword()"
+          ></ion-icon>
+        </div>
+      </div>
+
+      <div class="error-msg" *ngIf="error">
+        {{ error }}
+      </div>
+
+      <button class="login-btn" (click)="login()" [disabled]="loading">
+        <ion-spinner *ngIf="loading" name="crescent"></ion-spinner>
+        <span *ngIf="!loading">Ingresar como Admin</span>
+      </button>
+
+      <div class="divider">
+        <span>o</span>
+      </div>
+
+      <button class="visitor-btn" (click)="enterAsVisitor()" [disabled]="loadingVisitor">
+        <ion-spinner *ngIf="loadingVisitor" name="crescent"></ion-spinner>
+        <ion-icon *ngIf="!loadingVisitor" name="person-outline"></ion-icon>
+        <span *ngIf="!loadingVisitor">Entrar como Visitante</span>
+      </button>
+
+      <div class="roles-info">
+        <p><strong>Visitante:</strong> solo lectura, sin edición</p>
+        <p><strong>Admin:</strong> acceso completo con edición</p>
+      </div>
+
+    </div>
+
+  </div>
+</ion-content>

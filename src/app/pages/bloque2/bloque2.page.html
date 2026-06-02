@@ -1,0 +1,101 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tabs/arquitectura" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>
+      <div class="header-title">
+        <span class="header-sub">Bloque 2</span>
+        <span class="header-main">Staging Area</span>
+      </div>
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <div class="intro-card gray">
+    <ion-icon name="layers-outline"></ion-icon>
+    <div>
+      <h2>Landing Zone — Raw Data</h2>
+      <p>Zona de aterrizaje temporal donde los datos crudos son recibidos, validados inicialmente y preparados antes del proceso ETL</p>
+    </div>
+  </div>
+
+  <p class="section-label">TABLAS DE ATERRIZAJE</p>
+
+  <div class="tabla-card">
+    <div class="tabla-header gray">
+      <ion-icon name="layers-outline"></ion-icon>
+      <span>stg_estudiantes_raw</span>
+    </div>
+    <div class="tabla-body">
+      <div class="campo"><span class="campo-nombre">id_estudiante</span><span class="campo-tipo">VARCHAR</span></div>
+      <div class="campo"><span class="campo-nombre">nombre_completo</span><span class="campo-tipo">VARCHAR</span></div>
+      <div class="campo"><span class="campo-nombre">codigo_carrera</span><span class="campo-tipo">VARCHAR</span></div>
+      <div class="campo"><span class="campo-nombre">ciclo_actual</span><span class="campo-tipo">INT</span></div>
+      <div class="campo"><span class="campo-nombre">fecha_carga</span><span class="campo-tipo">DATETIME</span></div>
+    </div>
+  </div>
+
+  <div class="tabla-card">
+    <div class="tabla-header gray">
+      <ion-icon name="layers-outline"></ion-icon>
+      <span>stg_notas_raw</span>
+    </div>
+    <div class="tabla-body">
+      <div class="campo"><span class="campo-nombre">id_estudiante</span><span class="campo-tipo">VARCHAR</span></div>
+      <div class="campo"><span class="campo-nombre">promedio_academico</span><span class="campo-tipo">DECIMAL</span></div>
+      <div class="campo"><span class="campo-nombre">evals_desaprobadas</span><span class="campo-tipo">INT</span></div>
+      <div class="campo"><span class="campo-nombre">creditos_matriculados</span><span class="campo-tipo">INT</span></div>
+    </div>
+  </div>
+
+  <div class="tabla-card">
+    <div class="tabla-header gray">
+      <ion-icon name="layers-outline"></ion-icon>
+      <span>stg_asistencia_raw</span>
+    </div>
+    <div class="tabla-body">
+      <div class="campo"><span class="campo-nombre">id_estudiante</span><span class="campo-tipo">VARCHAR</span></div>
+      <div class="campo"><span class="campo-nombre">porcentaje_asistencia</span><span class="campo-tipo">DECIMAL</span></div>
+      <div class="campo"><span class="campo-nombre">tardanzas</span><span class="campo-tipo">INT</span></div>
+      <div class="campo"><span class="campo-nombre">inasistencias</span><span class="campo-tipo">INT</span></div>
+    </div>
+  </div>
+
+  <p class="section-label">PROCESO DE VALIDACIÓN INICIAL</p>
+
+  <div class="validacion-item ok">
+    <ion-icon name="checkmark-circle-outline"></ion-icon>
+    <div>
+      <h3>Control de duplicados</h3>
+      <p>Detección y eliminación de registros duplicados por ID estudiante</p>
+    </div>
+  </div>
+
+  <div class="validacion-item ok">
+    <ion-icon name="checkmark-circle-outline"></ion-icon>
+    <div>
+      <h3>Validación de nulos</h3>
+      <p>Identificación de campos obligatorios vacíos antes de continuar</p>
+    </div>
+  </div>
+
+  <div class="validacion-item warning">
+    <ion-icon name="warning-outline"></ion-icon>
+    <div>
+      <h3>Datos no estructurados</h3>
+      <p>Textos de foros LMS y comentarios son separados para procesamiento NLP posterior</p>
+    </div>
+  </div>
+
+  <div class="validacion-item ok">
+    <ion-icon name="sync-outline"></ion-icon>
+    <div>
+      <h3>Logs de carga</h3>
+      <p>Registro de fecha, hora y cantidad de registros recibidos por cada fuente</p>
+    </div>
+  </div>
+
+</ion-content>

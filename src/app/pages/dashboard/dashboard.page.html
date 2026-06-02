@@ -1,0 +1,120 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>
+      <div class="header-title">
+        <span class="header-sub">UniBI Analytics · 2026-I</span>
+        <span class="header-main">Dashboard Ejecutivo</span>
+      </div>
+    </ion-title>
+    <ion-buttons slot="end">
+      <ion-button><ion-icon name="notifications-outline"></ion-icon></ion-button>
+      <ion-button><ion-icon name="ellipsis-vertical-outline"></ion-icon></ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <p class="section-label">MÉTRICAS CLAVE · Semestre 2026-I</p>
+
+<div class="kpi-grid">
+  <div class="kpi-card">
+    <p class="kpi-label">Total en riesgo</p>
+    <p class="kpi-value red">{{ kpis.totalRiesgo | number }}</p>
+    <p class="kpi-trend up">▲ 12.5% vs sem. ant.</p>
+  </div>
+  <div class="kpi-card">
+    <p class="kpi-label">Tasa de deserción</p>
+    <p class="kpi-value red">{{ kpis.tasaDesercion }}%</p>
+    <p class="kpi-trend down">▼ 2.1% vs sem. ant.</p>
+  </div>
+  <div class="kpi-card">
+    <p class="kpi-label">Tiempo resp. (días)</p>
+    <p class="kpi-value amber">{{ kpis.tiempoRespuesta }}</p>
+    <p class="kpi-trend up">▲ +0.8 vs sem. ant.</p>
+  </div>
+  <div class="kpi-card">
+    <p class="kpi-label">Efectividad tutoría</p>
+    <p class="kpi-value green">{{ kpis.efectividadTutoria }}%</p>
+    <p class="kpi-trend down">▲ 5.2% vs sem. ant.</p>
+  </div>
+</div>
+
+  <div class="card">
+    <p class="card-title">Riesgo por facultad (top 5)</p>
+    <div class="bar-row">
+      <span class="bar-label">Ing. Sistemas</span>
+      <div class="bar-track"><div class="bar-fill red" style="width:72%"></div></div>
+      <span class="bar-pct red">72%</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">Derecho</span>
+      <div class="bar-track"><div class="bar-fill amber" style="width:58%"></div></div>
+      <span class="bar-pct amber">58%</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">Administración</span>
+      <div class="bar-track"><div class="bar-fill blue" style="width:45%"></div></div>
+      <span class="bar-pct blue">45%</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">Educación</span>
+      <div class="bar-track"><div class="bar-fill blue" style="width:38%"></div></div>
+      <span class="bar-pct blue">38%</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">Medicina</span>
+      <div class="bar-track"><div class="bar-fill green" style="width:22%"></div></div>
+      <span class="bar-pct green">22%</span>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div class="card">
+      <p class="card-title">Factor de riesgo</p>
+      <div class="factor-row">
+        <span class="factor-label">Académico</span>
+        <span class="chip red">52%</span>
+      </div>
+      <div class="factor-row">
+        <span class="factor-label">Económico</span>
+        <span class="chip amber">35%</span>
+      </div>
+      <div class="factor-row">
+        <span class="factor-label">Emocional</span>
+        <span class="chip purple">13%</span>
+      </div>
+    </div>
+    <div class="card">
+      <p class="card-title">Predicción 7 días</p>
+      <div class="mini-bars">
+        <div class="mini-bar" style="height:55%"></div>
+        <div class="mini-bar" style="height:68%"></div>
+        <div class="mini-bar" style="height:85%"></div>
+        <div class="mini-bar" style="height:80%"></div>
+        <div class="mini-bar" style="height:62%"></div>
+        <div class="mini-bar" style="height:42%"></div>
+        <div class="mini-bar" style="height:30%"></div>
+      </div>
+      <p class="dias-label">L &nbsp; M &nbsp; X &nbsp; J &nbsp; V &nbsp; S &nbsp; D</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="card-title">Ranking carreras por deserción</p>
+    <table class="ranking-table">
+      <thead>
+        <tr>
+          <th>#</th><th>Carrera</th><th>Estud.</th><th>Riesgo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="muted">1</td><td>Ing. Sistemas</td><td class="right">234</td><td class="right"><span class="chip red">72%</span></td></tr>
+        <tr><td class="muted">2</td><td>Derecho</td><td class="right">187</td><td class="right"><span class="chip amber">58%</span></td></tr>
+        <tr><td class="muted">3</td><td>Administración</td><td class="right">156</td><td class="right"><span class="chip blue">45%</span></td></tr>
+        <tr><td class="muted">4</td><td>Educación</td><td class="right">98</td><td class="right"><span class="chip blue">38%</span></td></tr>
+        <tr><td class="muted">5</td><td>Medicina</td><td class="right">67</td><td class="right"><span class="chip green">22%</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+</ion-content>
