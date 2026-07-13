@@ -1,0 +1,55 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tabs/arquitectura" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>
+      <div class="header-title">
+        <span class="header-sub">Bloque 8</span>
+        <span class="header-main">Big Data — Las 7 V's</span>
+      </div>
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <div class="intro-card teal">
+    <ion-icon name="analytics-outline"></ion-icon>
+    <div>
+      <h2>Big Data aplicado a la Deserción Estudiantil</h2>
+      <p>Análisis de las 7 características del Big Data presentes en la plataforma UniBI Analytics</p>
+    </div>
+  </div>
+
+  <p class="section-label">MATRIZ DE LAS 7 V's DEL BIG DATA</p>
+
+  <div *ngFor="let v of vs" class="v-card">
+    <div class="v-header">
+      <div class="v-badge" [class]="v.color">{{ v.letra }}</div>
+      <div class="v-title">
+        <h3>{{ v.nombre }}</h3>
+      </div>
+      <span class="nivel-badge" [class]="v.color">{{ v.nivel }}</span>
+    </div>
+    <p class="v-evidencia">{{ v.evidencia }}</p>
+  </div>
+
+  <p class="section-label">MATRIZ DE BENEFICIOS Y DESAFÍOS</p>
+
+  <div *ngFor="let d of desafios" class="desafio-card" [class]="'border-' + d.color">
+    <span class="aspecto-label">{{ d.aspecto }}</span>
+    <p>{{ d.desc }}</p>
+  </div>
+
+  <p class="section-label">ARQUITECTURA BIG DATA — 7 CAPAS</p>
+
+  <div *ngFor="let a of arquitectura; let last = last" class="arq-item">
+    <div class="arq-capa" [class]="'bg-' + a.color">
+      <span class="capa-nombre">{{ a.capa }}</span>
+      <span class="capa-comp">{{ a.componentes }}</span>
+    </div>
+    <div class="arq-flecha" *ngIf="!last">↓</div>
+  </div>
+
+</ion-content>

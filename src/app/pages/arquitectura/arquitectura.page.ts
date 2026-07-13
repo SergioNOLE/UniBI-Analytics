@@ -8,7 +8,8 @@ import { addIcons } from 'ionicons';
 import {
   notificationsOutline, ellipsisVerticalOutline, serverOutline,
   layersOutline, filterOutline, cubeOutline, hardwareChipOutline,
-  analyticsOutline, phonePortraitOutline, chevronForwardOutline
+  analyticsOutline, phonePortraitOutline, chevronForwardOutline,
+  cloudOutline, wifiOutline, barChartOutline
 } from 'ionicons/icons';
 
 @Component({
@@ -21,9 +22,10 @@ import {
 export class ArquitecturaPage {
   constructor(private router: Router) {
     addIcons({
-      notificationsOutline, ellipsisVerticalOutline, serverOutline,
-      layersOutline, filterOutline, cubeOutline, hardwareChipOutline,
-      analyticsOutline, phonePortraitOutline, chevronForwardOutline
+    notificationsOutline, ellipsisVerticalOutline, serverOutline,
+    layersOutline, filterOutline, cubeOutline, hardwareChipOutline,
+    analyticsOutline, phonePortraitOutline, chevronForwardOutline,
+    cloudOutline, wifiOutline, barChartOutline
     });
   }
 

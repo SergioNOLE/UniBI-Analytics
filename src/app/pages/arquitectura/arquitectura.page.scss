@@ -69,3 +69,19 @@
   cursor: pointer;
   &:active { opacity: 0.8; }
 }
+
+.bloque-teal   { border-left-color: #00897B; }
+.bloque-coral  { border-left-color: #E53935; }
+.bloque-indigo { border-left-color: #3949AB; }
+
+.bloque-numero {
+  &.teal   { background: #003D35; color: #4DB6AC; }
+  &.coral  { background: #3D0000; color: #EF9A9A; }
+  &.indigo { background: #0D1545; color: #9FA8DA; }
+}
+
+.chip {
+  &.teal   { background: #003D35; color: #4DB6AC; }
+  &.coral  { background: #3D0000; color: #EF9A9A; }
+  &.indigo { background: #0D1545; color: #9FA8DA; }
+}

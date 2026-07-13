@@ -25,4 +25,19 @@ export const routes: Routes = [
   { path: 'bloque5', loadComponent: () => import('./pages/bloque5/bloque5.page').then(m => m.Bloque5Page) },
   { path: 'bloque6', loadComponent: () => import('./pages/bloque6/bloque6.page').then(m => m.Bloque6Page) },
   { path: 'bloque7', loadComponent: () => import('./pages/bloque7/bloque7.page').then(m => m.Bloque7Page) },
+  {
+    path: 'bloque8',
+    loadComponent: () => import('./pages/bloque8/bloque8.page').then( m => m.Bloque8Page)
+  },
+  {
+    path: 'bloque9',
+    loadComponent: () => import('./pages/bloque9/bloque9.page').then( m => m.Bloque9Page)
+  },
+  {
+    path: 'bloque10',
+    loadComponent: () => import('./pages/bloque10/bloque10.page').then( m => m.Bloque10Page)
+  },
+  { path: 'bloque8', loadComponent: () => import('./pages/bloque8/bloque8.page').then(m => m.Bloque8Page) },
+  { path: 'bloque9', loadComponent: () => import('./pages/bloque9/bloque9.page').then(m => m.Bloque9Page) },
+  { path: 'bloque10', loadComponent: () => import('./pages/bloque10/bloque10.page').then(m => m.Bloque10Page) },
 ];

@@ -1,0 +1,87 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tabs/arquitectura" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>
+      <div class="header-title">
+        <span class="header-sub">Bloque 9</span>
+        <span class="header-main">IoT + Cloud Computing</span>
+      </div>
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <div class="intro-card coral">
+    <ion-icon name="wifi-outline"></ion-icon>
+    <div>
+      <h2>IoT + Big Data + Cloud Computing</h2>
+      <p>Arquitectura integrada para captura automática de datos estudiantiles en tiempo real</p>
+    </div>
+  </div>
+
+  <p class="section-label">DISPOSITIVO IoT SELECCIONADO</p>
+
+  <div class="dispositivo-card">
+    <div class="dispositivo-row">
+      <span class="d-label">Proyecto</span>
+      <span class="d-valor">{{ dispositivoIoT.nombre }}</span>
+    </div>
+    <div class="dispositivo-row">
+      <span class="d-label">Problema</span>
+      <span class="d-valor">{{ dispositivoIoT.problema }}</span>
+    </div>
+    <div class="dispositivo-row">
+      <span class="d-label">Variable</span>
+      <span class="d-valor">{{ dispositivoIoT.variable }}</span>
+    </div>
+    <div class="dispositivo-row">
+      <span class="d-label">Dispositivo IoT</span>
+      <span class="d-valor highlight">{{ dispositivoIoT.dispositivo }}</span>
+    </div>
+    <div class="dispositivo-row">
+      <span class="d-label">Sensor</span>
+      <span class="d-valor">{{ dispositivoIoT.sensor }}</span>
+    </div>
+    <div class="dispositivo-row last">
+      <span class="d-label">Frecuencia</span>
+      <span class="d-valor">{{ dispositivoIoT.frecuencia }}</span>
+    </div>
+  </div>
+
+  <p class="section-label">FLUJO DE DATOS IoT</p>
+
+  <div *ngFor="let f of flujoIoT; let last = last">
+    <div class="flujo-card" [class]="'border-' + f.color">
+      <div class="flujo-paso" [class]="f.color">{{ f.paso }}</div>
+      <div class="flujo-info">
+        <h3>{{ f.nombre }}</h3>
+        <p>{{ f.desc }}</p>
+      </div>
+    </div>
+    <div class="flujo-flecha" *ngIf="!last">↓</div>
+  </div>
+
+  <p class="section-label">ARQUITECTURA BIG DATA CON IoT</p>
+
+  <div *ngFor="let a of arquitecturaBigData; let last = last" class="arq-item">
+    <div class="arq-capa" [class]="'bg-' + a.color">
+      <span class="capa-nombre">{{ a.capa }}</span>
+      <span class="capa-comp">{{ a.herramienta }}</span>
+    </div>
+    <div class="arq-flecha" *ngIf="!last">↓</div>
+  </div>
+
+  <p class="section-label">ARQUITECTURA CLOUD COMPUTING</p>
+
+  <div *ngFor="let c of arquitecturaCloud" class="cloud-card">
+    <div class="cloud-info">
+      <span class="cloud-necesidad">{{ c.necesidad }}</span>
+      <h3>{{ c.servicio }}</h3>
+    </div>
+    <span class="tipo-badge" [class]="c.color">{{ c.tipo }}</span>
+  </div>
+
+</ion-content>

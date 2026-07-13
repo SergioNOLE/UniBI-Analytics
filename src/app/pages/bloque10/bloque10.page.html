@@ -1,0 +1,124 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tabs/arquitectura" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>
+      <div class="header-title">
+        <span class="header-sub">Bloque 10</span>
+        <span class="header-main">Analítica Big Data</span>
+      </div>
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <div class="intro-card indigo">
+    <ion-icon name="bar-chart-outline"></ion-icon>
+    <div>
+      <h2>Analítica Descriptiva · Predictiva · Web</h2>
+      <p>Arquitectura completa de analítica para la plataforma UniBI Analytics de deserción estudiantil</p>
+    </div>
+  </div>
+
+  <!-- ANALÍTICA DESCRIPTIVA -->
+  <div class="seccion-header blue">
+    <ion-icon name="bar-chart-outline"></ion-icon>
+    <h2>Analítica Descriptiva</h2>
+  </div>
+  <p class="seccion-desc">Transforma datos históricos en indicadores visuales para la toma de decisiones institucionales</p>
+
+  <p class="section-label">FLUJO DE ARQUITECTURA DESCRIPTIVA</p>
+  <div *ngFor="let f of flujoDescriptivo; let last = last" class="arq-item">
+    <div class="arq-capa" [class]="'bg-' + f.color">
+      <span class="capa-nombre">{{ f.paso }}</span>
+      <span class="capa-comp">{{ f.detalle }}</span>
+    </div>
+    <div class="arq-flecha" *ngIf="!last">↓</div>
+  </div>
+
+  <p class="section-label">KPIs DEL PROYECTO</p>
+  <div *ngFor="let kpi of kpis" class="kpi-card">
+    <div class="kpi-top">
+      <h3>{{ kpi.nombre }}</h3>
+      <span class="freq-badge">{{ kpi.frecuencia }}</span>
+    </div>
+    <div class="kpi-formula">
+      <span class="formula-label">Fórmula:</span>
+      <span class="formula-text">{{ kpi.formula }}</span>
+    </div>
+  </div>
+
+  <!-- ANALÍTICA PREDICTIVA -->
+  <div class="seccion-header amber">
+    <ion-icon name="trending-up-outline"></ion-icon>
+    <h2>Analítica Predictiva</h2>
+  </div>
+  <p class="seccion-desc">Anticipa el riesgo de deserción usando modelos de Machine Learning entrenados con datos reales</p>
+
+  <p class="section-label">FLUJO PREDICTIVO</p>
+  <div class="flujo-predictivo">
+    <div class="fp-item">📊 Datos históricos</div>
+    <div class="fp-arrow">↓</div>
+    <div class="fp-item">🧪 Google Colab</div>
+    <div class="fp-arrow">↓</div>
+    <div class="fp-item">🔧 Preparación de datos</div>
+    <div class="fp-arrow">↓</div>
+    <div class="fp-item">🤖 Modelo Predictivo</div>
+    <div class="fp-arrow">↓</div>
+    <div class="fp-item">📈 Score de Riesgo (0–100%)</div>
+    <div class="fp-arrow">↓</div>
+    <div class="fp-item">📱 Dashboard UniBI Analytics</div>
+  </div>
+
+  <p class="section-label">CASOS DE USO PREDICTIVOS</p>
+  <div *ngFor="let c of casosPredictivos" class="caso-card" [class]="'border-' + c.color">
+    <div class="caso-header">
+      <h3>{{ c.caso }}</h3>
+      <span class="exactitud-badge" [class]="c.color">{{ c.exactitud }}</span>
+    </div>
+    <div class="caso-detalle">
+      <span class="detalle-item">{{ c.aprendizaje }}</span>
+      <span class="detalle-sep">·</span>
+      <span class="detalle-item algo">{{ c.algoritmo }}</span>
+    </div>
+  </div>
+
+  <!-- ANALÍTICA WEB -->
+  <div class="seccion-header green">
+    <ion-icon name="globe-outline"></ion-icon>
+    <h2>Analítica Web</h2>
+  </div>
+  <p class="seccion-desc">Monitorea el comportamiento digital de usuarios en la app UniBI Analytics</p>
+
+  <p class="section-label">ARQUITECTURA WEB ANALYTICS</p>
+  <div class="web-arq">
+    <div class="wa-item blue">Usuarios de la App</div>
+    <div class="wa-arrow">↓</div>
+    <div class="wa-item teal">Google Analytics 4</div>
+    <div class="wa-arrow">↓</div>
+    <div class="wa-item green">Google Tag Manager</div>
+    <div class="wa-arrow">↓</div>
+    <div class="wa-item amber">BigQuery Sandbox</div>
+    <div class="wa-arrow">↓</div>
+    <div class="wa-item purple">Google Colab</div>
+    <div class="wa-arrow">↓</div>
+    <div class="wa-item coral">Looker Studio</div>
+  </div>
+
+  <p class="section-label">EVENTOS MONITOREADOS</p>
+  <div class="eventos-card">
+    <div *ngFor="let e of eventosWeb; let i = index" class="evento-item">
+      <span class="evento-num">{{ i + 1 }}</span>
+      <span class="evento-texto">{{ e }}</span>
+    </div>
+  </div>
+
+  <p class="section-label">INDICADORES WEB</p>
+  <div *ngFor="let ind of indicadoresWeb" class="indicador-card">
+    <h3>{{ ind.indicador }}</h3>
+    <p>{{ ind.desc }}</p>
+  </div>
+
+</ion-content>
